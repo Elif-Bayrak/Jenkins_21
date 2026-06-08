@@ -75,6 +75,12 @@ public class Jenkins {
     @Test
     void Test16(){
         assertTrue(true);
-    }
 
+    }
+    @Test
+    void Test17(){
+        assertTrue(false);
+
+        //test basarili
+    }
 }
