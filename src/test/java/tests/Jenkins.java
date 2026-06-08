@@ -71,10 +71,14 @@ public class Jenkins {
         System.out.println("deneme");
         System.out.println("deneme");
     }
-   //true/false
+
     @Test
     void Test16(){
         assertTrue(true);
-    }
 
+    }
+    @Test
+    void Test17(){
+        assertTrue(false);
+    }
 }
